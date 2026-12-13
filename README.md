@@ -71,6 +71,12 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
         <b>AI for Business - Zawolf AI & ITI</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://lnkd.in/p/eipxTfk3">
+        <img src="events/rabhan-ai.jpg" width="250" /><br/>
+        <b>Rabhan AI</b>
+      </a> · <a href="https://rabhan.ai/">Website</a>
+    </td>
   </tr>
 </table>
 
