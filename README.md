@@ -23,12 +23,13 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
 
 ### Events & Invitations
 
-<!-- Add event and invitation photos inside the events/ folder and link them below -->
 <table>
   <tr>
     <td align="center">
-      <!-- <img src="events/event1.jpg" width="250" /><br/> -->
-      <b>Coming Soon</b>
+      <a href="https://lnkd.in/p/eswvEGRp">
+        <img src="events/gitex-global-2026.jpg" width="250" /><br/>
+        <b>GITEX Global & Expand North Star 2026</b>
+      </a>
     </td>
   </tr>
 </table>
