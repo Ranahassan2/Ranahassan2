@@ -75,7 +75,7 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
       <a href="https://lnkd.in/p/eipxTfk3">
         <img src="events/rabhan-ai.jpg" width="250" /><br/>
         <b>Rabhan AI</b>
-      </a> · <a href="https://rabhan.ai/">Website</a>
+      </a> · <a href="https://rabhan.ai/">Website (SaaS)</a>
     </td>
   </tr>
 </table>
