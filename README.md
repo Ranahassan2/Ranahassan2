@@ -51,6 +51,12 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
         <b>7D Summit 2026 - Mansoura University</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://lnkd.in/p/e8yZzkMe">
+        <img src="events/podcast-interview.jpg" width="250" /><br/>
+        <b>Podcast & Interview</b>
+      </a>
+    </td>
   </tr>
 </table>
 
