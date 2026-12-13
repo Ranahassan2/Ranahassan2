@@ -1,5 +1,5 @@
 <h1 align="center">Rana Hassan</h1>
-<h3 align="center">Head of AI @ SEG | Artificial Intelligence Engineer</h3>
+<h3 align="center">AI Manager @ SEG | Artificial Intelligence Engineer</h3>
 
 <p align="center">
   Building Intelligent Systems, Autonomous Agents, and Scalable SaaS Products.
