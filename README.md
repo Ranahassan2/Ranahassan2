@@ -31,6 +31,12 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
         <b>GITEX Global & Expand North Star 2026</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://lnkd.in/p/e7w95Y2u">
+        <img src="events/cairo-ict-2026.jpg" width="250" /><br/>
+        <b>Cairo ICT (30th Anniversary)</b>
+      </a>
+    </td>
   </tr>
 </table>
 
