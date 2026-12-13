@@ -1,8 +1,8 @@
 <h1 align="center">Rana Hassan</h1>
-<h3 align="center">AI Manager @ SEG | Artificial Intelligence Engineer</h3>
+<h3 align="center">AI Business Transformation Manager @ SEG | AI Engineer</h3>
 
 <p align="center">
-  Building Intelligent Systems, Autonomous Agents, and Scalable SaaS Products.
+  Building AI Solutions, Agentic Systems, Intelligent Automation, and Scalable SaaS Products.
 </p>
 
 ---
