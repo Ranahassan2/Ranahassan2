@@ -21,6 +21,18 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
 - **[Darqo AI](https://darqo.ai/):** *(AI Automation)* Engineered sophisticated intelligent systems and automation frameworks, rapidly scaling the startup's operational footprint ([LinkedIn](https://www.linkedin.com/in/darqo-ai-27380b324/)).
 - **[7D HUB](https://7d-summit.7dhub.co/):** *(Venture Studio Fund)* Focused on supporting, creating, and developing startups through strategic guidance and funding ([LinkedIn](https://www.linkedin.com/company/7d-hub/)).
 
+### Events & Invitations
+
+<!-- Add event and invitation photos inside the events/ folder and link them below -->
+<table>
+  <tr>
+    <td align="center">
+      <!-- <img src="events/event1.jpg" width="250" /><br/> -->
+      <b>Coming Soon</b>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### Languages and Tools
