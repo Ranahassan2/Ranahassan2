@@ -13,7 +13,7 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
 
 ### Startup Leadership Highlights
 
-- **[SEG Investment](https://www.linkedin.com/company/seginvestment/):** *(Financial & Investment)* Led the AI transformation and strategic vision, positioning the firm as a data-driven investment powerhouse using predictive analytics.
+- **[SEG Investment](https://www.linkedin.com/company/seginvestment/):** *(Financial & Investment)* Led the AI transformation and strategic vision, positioning the firm as a data-driven investment powerhouse using predictive analytics ([LinkedIn](https://www.linkedin.com/company/seginvestment/posts/?feedView=all)).
 - **[Zawolf AI](https://zawolf.ai/):** *(AI EdTech & B2B Solutions)* Spearheaded the foundational AI architecture for enterprise solutions and intelligent developer training platforms ([LinkedIn](https://www.linkedin.com/company/zawolf/)).
 - **[Tebaba AI](http://tebaba.ai/):** *(Healthcare Tech)* Directed the integration of advanced intelligent systems and medical symptom-checkers to power their platform ([LinkedIn](https://www.linkedin.com/company/tebaba/)).
 - **[Rabhan AI](https://rabhan.ai/):** *(E-commerce AI)* Architected end-to-end machine learning pipelines that automate marketing and sales forecasting for digital stores ([LinkedIn](https://www.linkedin.com/company/rabhan-ai/)).
