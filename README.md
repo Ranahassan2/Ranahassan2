@@ -37,6 +37,12 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
         <b>Cairo ICT (30th Anniversary)</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://lnkd.in/p/enkqYxrv">
+        <img src="events/sahabaclub-2026.jpg" width="250" /><br/>
+        <b>SahabaClub: Cloud Contact Centers & CRM</b>
+      </a>
+    </td>
   </tr>
 </table>
 
