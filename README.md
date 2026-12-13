@@ -64,6 +64,14 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://lnkd.in/p/ePaa9D4w">
+        <img src="events/zawolf-ai-iti-event.jpg" width="250" /><br/>
+        <b>AI for Business - Zawolf AI & ITI</b>
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
