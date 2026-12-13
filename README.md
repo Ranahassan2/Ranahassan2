@@ -57,6 +57,12 @@ As an Artificial Intelligence Engineer and Head of AI, I specialize in driving c
         <b>Podcast & Interview</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://lnkd.in/p/eQAQyszr">
+        <img src="events/unipilot-ai-session.jpg" width="250" /><br/>
+        <b>Building UniPilot AI: Tech Session</b>
+      </a>
+    </td>
   </tr>
 </table>
 
